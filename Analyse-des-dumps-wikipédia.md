@@ -2,6 +2,7 @@ Cette page décrits les étapes nécessaires pour extraire le contenu des articl
 1-	Installer Python 2.7 : dépend de Windows :
 * [Download Windows x86-64 MSI installer](https://www.python.org/ftp/python/2.7.14/python-2.7.14.amd64.msi)
 * [Download Windows x86 MSI installer](https://www.python.org/ftp/python/2.7.14/python-2.7.14.msi)
+
 Soit **[Racine]** le chemin du dossier d’installation. Il contient le fichier « python.exe »
 
 2-	Télécharger les fichiers suivants du Dump Wikipédia :
